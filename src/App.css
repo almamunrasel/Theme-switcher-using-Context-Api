@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+
+.app.light {
+  background: white;
+  color: black;
+}
+
+.app.dark {
+  background: black;
+  color: white;
+}
